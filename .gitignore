@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+corp-ca-bundle.pem
+runs/
+.DS_Store
